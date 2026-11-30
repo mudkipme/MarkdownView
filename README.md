@@ -29,7 +29,7 @@ Powered by [swift-markdown](https://github.com/swiftlang/swift-markdown), fully 
 You can view documentation on:
 
 - [main @ Swift Package Index](https://swiftpackageindex.com/LiYanan2004/MarkdownView/main/documentation/MarkdownView)
-- [main @ GitHub Pages](https://liyanan2004.github.io/MarkdownView/documentation/markdownview/)
+- [main @ GitHub Pages](https://liyanan2004.github.io/MarkdownView/main/documentation/markdownview/)
 
 ## Getting Started
 
@@ -110,7 +110,7 @@ MarkdownView("Inline math: $E = mc^2$")
     .markdownMathRenderingEnabled()
 ```
 
-Both inline math and display math are supported.
+Both inline math and display math are supported. A formula that SwiftMath can't render is shown as its source.
 
 Math rendering is available on iOS and macOS when the `LaTeX` trait is enabled. The trait is enabled by default.
 
